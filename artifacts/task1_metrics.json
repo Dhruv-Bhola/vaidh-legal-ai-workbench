@@ -1,0 +1,22 @@
+{
+  "ocr_evaluation": [
+    {
+      "document_id": "controlled-ocr-en",
+      "language": "en",
+      "method": "ocr",
+      "exact_cer": 0.0094,
+      "ws_norm_cer": 0.0,
+      "ref_chars": 319,
+      "negation_preserved": true
+    },
+    {
+      "document_id": "controlled-ocr-hi",
+      "language": "hi",
+      "method": "ocr",
+      "exact_cer": 0.0227,
+      "ws_norm_cer": 0.013,
+      "ref_chars": 308,
+      "negation_preserved": true
+    }
+  ]
+}

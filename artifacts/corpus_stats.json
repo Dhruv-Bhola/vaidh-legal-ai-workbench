@@ -1,0 +1,7 @@
+{
+  "total_documents": 244,
+  "total_words": 1000000,
+  "total_passages": 5966,
+  "chunk_size_chars": 1200,
+  "overlap_chars": 200
+}

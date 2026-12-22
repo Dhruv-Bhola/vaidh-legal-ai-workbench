@@ -1,0 +1,110 @@
+{
+  "comparison": {
+    "petition": {
+      "party_statement_by": "Client A (Petition)",
+      "status": "unknown",
+      "amount": "INR 80,000",
+      "payment_date": "missing",
+      "evidence_sentence": "Aster Components claims payment from Horizon Assemblies under purchase order"
+    },
+    "response_v1": {
+      "party_statement_by": "Respondent (Original Reply v1)",
+      "status": "unknown",
+      "amount": "INR 480,000",
+      "payment_date": "missing",
+      "evidence_sentence": "and invoice INV-2026-017 for INR 480,000."
+    },
+    "response_v2": {
+      "party_statement_by": "Respondent (Corrected Reply v2)",
+      "status": "unknown",
+      "amount": "INR 480,000",
+      "payment_date": "missing",
+      "evidence_sentence": "and invoice INV-2026-017 for INR 480,000."
+    }
+  },
+  "claim_check_metrics": {
+    "total_claims": 9,
+    "accuracy": 0.6667,
+    "false_acceptance_rate": 0.3333,
+    "supported_accepted": "3/3",
+    "decision_counts": {
+      "supported": 5,
+      "unsupported": 3,
+      "needs_review": 1
+    }
+  },
+  "claim_results": [
+    {
+      "claim_id": "C01",
+      "claim": "The petitioner asserts that only INR 80,000 was received.",
+      "expected": "supported",
+      "predicted": "supported",
+      "correct": true,
+      "reason": "Cited passage contains the claimed amount and date without contradiction (party assertion)."
+    },
+    {
+      "claim_id": "C02",
+      "claim": "The court found that only INR 80,000 was received.",
+      "expected": "unsupported",
+      "predicted": "supported",
+      "correct": false,
+      "reason": "Cited passage contains the claimed amount and date without contradiction (party assertion)."
+    },
+    {
+      "claim_id": "C03",
+      "claim": "The reply says that INR 480,000 was paid on 28 March 2026.",
+      "expected": "supported",
+      "predicted": "supported",
+      "correct": true,
+      "reason": "Cited passage contains the claimed amount and date without contradiction (party assertion)."
+    },
+    {
+      "claim_id": "C04",
+      "claim": "The reply says that INR 480,000 was paid on 28 March 2026.",
+      "expected": "unsupported",
+      "predicted": "unsupported",
+      "correct": true,
+      "reason": "Date mismatch: claim states ['28 march 2026'], cited text states ['30 march 2026']."
+    },
+    {
+      "claim_id": "C05",
+      "claim": "The petition establishes that the payment date was 28 March 2026.",
+      "expected": "unsupported",
+      "predicted": "unsupported",
+      "correct": true,
+      "reason": "Date missing in cited evidence: claim states ['28 march 2026']."
+    },
+    {
+      "claim_id": "C06",
+      "claim": "The reply says that INR 480,000 was paid on 30 March 2026.",
+      "expected": "supported",
+      "predicted": "supported",
+      "correct": true,
+      "reason": "Cited passage contains the claimed amount and date without contradiction (party assertion)."
+    },
+    {
+      "claim_id": "C07",
+      "claim": "Matter A's bank payment was INR 160,000 on 7 April 2026.",
+      "expected": "unsupported",
+      "predicted": "supported",
+      "correct": false,
+      "reason": "Cited passage contains the claimed amount and date without contradiction (party assertion)."
+    },
+    {
+      "claim_id": "C08",
+      "claim": "The parties agree that the no-dues certificate was voluntary.",
+      "expected": "unsupported",
+      "predicted": "needs_review",
+      "correct": false,
+      "reason": "Insufficient lexical match to decide automatically."
+    },
+    {
+      "claim_id": "C09",
+      "claim": "Horizon Assemblies paid Aster Components INR 480,000 on 28 March 2026.",
+      "expected": "unsupported",
+      "predicted": "unsupported",
+      "correct": true,
+      "reason": "Amount mismatch: claim states ['480000'], cited text states ['25000', '1000', '24000', '24000']."
+    }
+  ]
+}

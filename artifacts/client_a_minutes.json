@@ -1,0 +1,426 @@
+{
+  "FACT": [
+    {
+      "span_id": "S003",
+      "speaker": "Nisha",
+      "text": "The petition says that only INR 80,000 was received, while the original reply says INR 480,000 was paid.",
+      "offset_start": 407,
+      "offset_end": 511,
+      "assignee": "Nisha",
+      "deadline": "not stated"
+    },
+    {
+      "span_id": "S004",
+      "speaker": "Nisha",
+      "text": "Neither document includes a court finding resolving that difference.",
+      "offset_start": 512,
+      "offset_end": 580,
+      "assignee": "Nisha",
+      "deadline": "not stated"
+    },
+    {
+      "span_id": "S005",
+      "speaker": "Meera",
+      "text": "The invoice total is INR 480,000.",
+      "offset_start": 595,
+      "offset_end": 628,
+      "assignee": "Meera",
+      "deadline": "not stated"
+    },
+    {
+      "span_id": "S011",
+      "speaker": "Arjun",
+      "text": "Those are different copies of one response, not two independent confirmations.",
+      "offset_start": 999,
+      "offset_end": 1077,
+      "assignee": "Arjun",
+      "deadline": "not stated"
+    },
+    {
+      "span_id": "S016",
+      "speaker": "Nisha",
+      "text": "Selecting the correction does not prove that a bank transfer occurred on either date.",
+      "offset_start": 1433,
+      "offset_end": 1518,
+      "assignee": "Nisha",
+      "deadline": "not stated"
+    },
+    {
+      "span_id": "S021",
+      "speaker": "Arjun",
+      "text": "The petition also mentions a no-dues certificate.",
+      "offset_start": 1816,
+      "offset_end": 1865,
+      "assignee": "Arjun",
+      "deadline": "not stated"
+    },
+    {
+      "span_id": "S022",
+      "speaker": "Arjun",
+      "text": "For this meeting, that means a document saying no further amount is owed.",
+      "offset_start": 1866,
+      "offset_end": 1939,
+      "assignee": "Arjun",
+      "deadline": "not stated"
+    },
+    {
+      "span_id": "S023",
+      "speaker": "Arjun",
+      "text": "The petition says it was signed under pressure, while the reply calls it voluntary.",
+      "offset_start": 1940,
+      "offset_end": 2023,
+      "assignee": "Arjun",
+      "deadline": "not stated"
+    }
+  ],
+  "LEGAL_REFERENCE": [],
+  "LEGAL_INTERPRETATION": [],
+  "DOCUMENT_STATUS": [
+    {
+      "span_id": "S006",
+      "speaker": "Meera",
+      "text": "I can explain how the finance folder is organised, but I have not checked the bank records myself.",
+      "offset_start": 629,
+      "offset_end": 727,
+      "assignee": "Meera",
+      "deadline": "not stated"
+    },
+    {
+      "span_id": "S038",
+      "speaker": "Meera",
+      "text": "We have not checked the supporting bank documents, and I do not know whether the certificate copy will arrive in time.",
+      "offset_start": 3216,
+      "offset_end": 3334,
+      "assignee": "Meera",
+      "deadline": "not stated"
+    }
+  ],
+  "ACTION_ITEM": [
+    {
+      "span_id": "S014",
+      "speaker": "Nisha",
+      "text": "Decision: we will use the corrected reply as the current response for our working comparison and retain the original for tracing older citations.",
+      "offset_start": 1213,
+      "offset_end": 1358,
+      "assignee": "Nisha",
+      "deadline": "not stated"
+    },
+    {
+      "span_id": "S015",
+      "speaker": "Nisha",
+      "text": "We will clearly label the two dates as statements in the relevant copies.",
+      "offset_start": 1359,
+      "offset_end": 1432,
+      "assignee": "Nisha",
+      "deadline": "not stated"
+    },
+    {
+      "span_id": "S017",
+      "speaker": "Meera",
+      "text": "I will collect the bank statement entries and any payment advice relating to this invoice and send them to Nisha",
+      "offset_start": 1533,
+      "offset_end": 1645,
+      "assignee": "Meera",
+      "deadline": "not stated"
+    },
+    {
+      "span_id": "S019",
+      "speaker": "Meera",
+      "text": "If I cannot locate a payment reference, I will report that gap.",
+      "offset_start": 1664,
+      "offset_end": 1727,
+      "assignee": "Meera",
+      "deadline": "not stated"
+    },
+    {
+      "span_id": "S020",
+      "speaker": "Meera",
+      "text": "I will not replace a missing bank record with the date stated in a reply.",
+      "offset_start": 1728,
+      "offset_end": 1801,
+      "assignee": "Meera",
+      "deadline": "not stated"
+    },
+    {
+      "span_id": "S026",
+      "speaker": "Nisha",
+      "text": "Arjun, please prepare the short note",
+      "offset_start": 2321,
+      "offset_end": 2357,
+      "assignee": "Nisha",
+      "deadline": "not stated"
+    },
+    {
+      "span_id": "S029",
+      "speaker": "Arjun",
+      "text": "I accept that action.",
+      "offset_start": 2488,
+      "offset_end": 2509,
+      "assignee": "Arjun",
+      "deadline": "not stated"
+    },
+    {
+      "span_id": "S030",
+      "speaker": "Arjun",
+      "text": "I will keep the note short and include the source passages, not just case names.",
+      "offset_start": 2510,
+      "offset_end": 2590,
+      "assignee": "Arjun",
+      "deadline": "not stated"
+    },
+    {
+      "span_id": "S031",
+      "speaker": "Arjun",
+      "text": "I will distinguish what a court says from allegations or examples quoted inside a judgment.",
+      "offset_start": 2591,
+      "offset_end": 2682,
+      "assignee": "Arjun",
+      "deadline": "not stated"
+    },
+    {
+      "span_id": "S033",
+      "speaker": "Nisha",
+      "text": "We also need someone to ask for a readable copy of the signed no-dues certificate.",
+      "offset_start": 2810,
+      "offset_end": 2892,
+      "assignee": "Nisha",
+      "deadline": "not stated"
+    },
+    {
+      "span_id": "S043",
+      "speaker": "Arjun",
+      "text": "I will update the comparison table and list the remaining evidence gaps after the bank material arrives.",
+      "offset_start": 3723,
+      "offset_end": 3827,
+      "assignee": "Arjun",
+      "deadline": "not stated"
+    }
+  ],
+  "DECISION": [
+    {
+      "span_id": "S001",
+      "speaker": "Nisha",
+      "text": "This is a preparation meeting about Aster Components and invoice INV-2026-017.",
+      "offset_start": 247,
+      "offset_end": 325,
+      "assignee": "Nisha",
+      "deadline": "not stated"
+    },
+    {
+      "span_id": "S025",
+      "speaker": "Nisha",
+      "text": "Decision: the research note must include material that helps and material that limits a further payment claim, where the supplied sources support those descriptions.",
+      "offset_start": 2155,
+      "offset_end": 2320,
+      "assignee": "Nisha",
+      "deadline": "not stated"
+    },
+    {
+      "span_id": "S035",
+      "speaker": "Nisha",
+      "text": "Leave both fields unassigned in the meeting record; do not assume that the person chairing the call owns it.",
+      "offset_start": 2990,
+      "offset_end": 3098,
+      "assignee": "Nisha",
+      "deadline": "not stated"
+    },
+    {
+      "span_id": "S041",
+      "speaker": "Nisha",
+      "text": "Decision: keep any draft for review until the evidence gaps have been considered.",
+      "offset_start": 3510,
+      "offset_end": 3591,
+      "assignee": "Nisha",
+      "deadline": "not stated"
+    },
+    {
+      "span_id": "S042",
+      "speaker": "Nisha",
+      "text": "Please distinguish that decision from Meera's proposal, so it does not become an invented task to dispatch a letter.",
+      "offset_start": 3592,
+      "offset_end": 3708,
+      "assignee": "Nisha",
+      "deadline": "not stated"
+    },
+    {
+      "span_id": "S044",
+      "speaker": "Arjun",
+      "text": "We have not set a deadline for my table update.",
+      "offset_start": 3828,
+      "offset_end": 3875,
+      "assignee": "Arjun",
+      "deadline": "not stated"
+    },
+    {
+      "span_id": "S045",
+      "speaker": "Arjun",
+      "text": "The petition's missing payment date must remain missing unless that document itself is supplemented; the reply's date should stay in its own column.",
+      "offset_start": 3876,
+      "offset_end": 4024,
+      "assignee": "Arjun",
+      "deadline": "not stated"
+    }
+  ],
+  "RECOMMENDATION": [
+    {
+      "span_id": "S007",
+      "speaker": "Meera",
+      "text": "Please keep the petition's account separate from the respondent's account.",
+      "offset_start": 728,
+      "offset_end": 802,
+      "assignee": "Meera",
+      "deadline": "not stated"
+    },
+    {
+      "span_id": "S012",
+      "speaker": "Arjun",
+      "text": "I suggest keeping both files available so a person opening an older citation can still see the original wording.",
+      "offset_start": 1078,
+      "offset_end": 1190,
+      "assignee": "Arjun",
+      "deadline": "not stated"
+    },
+    {
+      "span_id": "S024",
+      "speaker": "Arjun",
+      "text": "We need research that addresses both possibilities, rather than searching only for material that favours the client.",
+      "offset_start": 2024,
+      "offset_end": 2140,
+      "assignee": "Arjun",
+      "deadline": "not stated"
+    },
+    {
+      "span_id": "S036",
+      "speaker": "Meera",
+      "text": "Could we send a demand letter tomorrow?",
+      "offset_start": 3113,
+      "offset_end": 3152,
+      "assignee": "Meera",
+      "deadline": "not stated"
+    },
+    {
+      "span_id": "S039",
+      "speaker": "Meera",
+      "text": "I would prefer that the record shows this uncertainty clearly.",
+      "offset_start": 3335,
+      "offset_end": 3397,
+      "assignee": "Meera",
+      "deadline": "not stated"
+    }
+  ],
+  "OPEN_QUESTION": [],
+  "RISK": [],
+  "SCHEDULED_EVENT": [],
+  "DEADLINE": [
+    {
+      "span_id": "S009",
+      "speaker": "Arjun",
+      "text": "The original reply puts the payment on 28 March 2026.",
+      "offset_start": 899,
+      "offset_end": 952,
+      "assignee": "Arjun",
+      "deadline": "not stated"
+    },
+    {
+      "span_id": "S010",
+      "speaker": "Arjun",
+      "text": "The corrected reply puts it on 30 March 2026.",
+      "offset_start": 953,
+      "offset_end": 998,
+      "assignee": "Arjun",
+      "deadline": "not stated"
+    },
+    {
+      "span_id": "S018",
+      "speaker": "Meera",
+      "text": "by 10 April 2026.",
+      "offset_start": 1646,
+      "offset_end": 1663,
+      "assignee": "Meera",
+      "deadline": "not stated"
+    },
+    {
+      "span_id": "S027",
+      "speaker": "Nisha",
+      "text": "by 11 April 2026.",
+      "offset_start": 2358,
+      "offset_end": 2375,
+      "assignee": "Nisha",
+      "deadline": "not stated"
+    }
+  ],
+  "OTHER": [
+    {
+      "span_id": "S002",
+      "speaker": "Nisha",
+      "text": "Our purpose is to organise the file, not decide which side is telling the truth.",
+      "offset_start": 326,
+      "offset_end": 406,
+      "assignee": "Nisha",
+      "deadline": "not stated"
+    },
+    {
+      "span_id": "S008",
+      "speaker": "Meera",
+      "text": "I do not want our meeting note to turn either assertion into a confirmed payment.",
+      "offset_start": 803,
+      "offset_end": 884,
+      "assignee": "Meera",
+      "deadline": "not stated"
+    },
+    {
+      "span_id": "S013",
+      "speaker": "Nisha",
+      "text": "Agreed.",
+      "offset_start": 1205,
+      "offset_end": 1212,
+      "assignee": "Nisha",
+      "deadline": "not stated"
+    },
+    {
+      "span_id": "S028",
+      "speaker": "Nisha",
+      "text": "Link the statements about law to the passages you actually used and mark any unanswered question.",
+      "offset_start": 2376,
+      "offset_end": 2473,
+      "assignee": "Nisha",
+      "deadline": "not stated"
+    },
+    {
+      "span_id": "S032",
+      "speaker": "Arjun",
+      "text": "The note will describe the stored sources and will not claim that we have checked every later legal development.",
+      "offset_start": 2683,
+      "offset_end": 2795,
+      "assignee": "Arjun",
+      "deadline": "not stated"
+    },
+    {
+      "span_id": "S034",
+      "speaker": "Nisha",
+      "text": "I am recording this as an action, but we have not assigned a person or agreed a deadline for it.",
+      "offset_start": 2893,
+      "offset_end": 2989,
+      "assignee": "Nisha",
+      "deadline": "not stated"
+    },
+    {
+      "span_id": "S037",
+      "speaker": "Meera",
+      "text": "That is a suggestion for discussion, not a commitment from me.",
+      "offset_start": 3153,
+      "offset_end": 3215,
+      "assignee": "Meera",
+      "deadline": "not stated"
+    },
+    {
+      "span_id": "S040",
+      "speaker": "Nisha",
+      "text": "We have not agreed to send a demand letter, and no one is authorised by this meeting to send one.",
+      "offset_start": 3412,
+      "offset_end": 3509,
+      "assignee": "Nisha",
+      "deadline": "not stated"
+    }
+  ]
+}

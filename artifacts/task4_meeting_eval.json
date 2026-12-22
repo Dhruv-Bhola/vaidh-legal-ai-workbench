@@ -1,0 +1,175 @@
+{
+  "model_name": "distilbert-base-uncased",
+  "device": "mps",
+  "epochs": 3,
+  "train_spans": 3893,
+  "dev_spans": 316,
+  "public_eval_spans": 337,
+  "initial_macro_f1": 0.0328,
+  "finetuned_macro_f1": 0.8241,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.2478,
+      "dev_macro_f1": 0.7762
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.0761,
+      "dev_macro_f1": 0.809
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.0173,
+      "dev_macro_f1": 0.8241
+    }
+  ],
+  "initial_per_class": {
+    "OTHER": {
+      "precision": 0.09375,
+      "recall": 0.08823529411764706,
+      "f1-score": 0.09090909090909091,
+      "support": 34.0
+    },
+    "FACT": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 41.0
+    },
+    "LEGAL_REFERENCE": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 16.0
+    },
+    "LEGAL_INTERPRETATION": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 13.0
+    },
+    "DOCUMENT_STATUS": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 16.0
+    },
+    "ACTION_ITEM": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 58.0
+    },
+    "DECISION": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 37.0
+    },
+    "RECOMMENDATION": {
+      "precision": 0.11382113821138211,
+      "recall": 0.3111111111111111,
+      "f1-score": 0.16666666666666666,
+      "support": 45.0
+    },
+    "OPEN_QUESTION": {
+      "precision": 0.07734806629834254,
+      "recall": 0.5833333333333334,
+      "f1-score": 0.13658536585365855,
+      "support": 24.0
+    },
+    "RISK": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 14.0
+    },
+    "SCHEDULED_EVENT": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 16.0
+    },
+    "DEADLINE": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 23.0
+    }
+  },
+  "finetuned_per_class": {
+    "OTHER": {
+      "precision": 0.5909090909090909,
+      "recall": 0.7647058823529411,
+      "f1-score": 0.6666666666666666,
+      "support": 34.0
+    },
+    "FACT": {
+      "precision": 0.6388888888888888,
+      "recall": 0.5609756097560976,
+      "f1-score": 0.5974025974025974,
+      "support": 41.0
+    },
+    "LEGAL_REFERENCE": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 16.0
+    },
+    "LEGAL_INTERPRETATION": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 13.0
+    },
+    "DOCUMENT_STATUS": {
+      "precision": 0.6,
+      "recall": 0.375,
+      "f1-score": 0.46153846153846156,
+      "support": 16.0
+    },
+    "ACTION_ITEM": {
+      "precision": 0.9,
+      "recall": 0.9310344827586207,
+      "f1-score": 0.9152542372881356,
+      "support": 58.0
+    },
+    "DECISION": {
+      "precision": 0.6285714285714286,
+      "recall": 0.5945945945945946,
+      "f1-score": 0.6111111111111112,
+      "support": 37.0
+    },
+    "RECOMMENDATION": {
+      "precision": 0.926829268292683,
+      "recall": 0.8444444444444444,
+      "f1-score": 0.8837209302325582,
+      "support": 45.0
+    },
+    "OPEN_QUESTION": {
+      "precision": 0.9583333333333334,
+      "recall": 0.9583333333333334,
+      "f1-score": 0.9583333333333334,
+      "support": 24.0
+    },
+    "RISK": {
+      "precision": 0.8125,
+      "recall": 0.9285714285714286,
+      "f1-score": 0.8666666666666667,
+      "support": 14.0
+    },
+    "SCHEDULED_EVENT": {
+      "precision": 0.9411764705882353,
+      "recall": 1.0,
+      "f1-score": 0.9696969696969697,
+      "support": 16.0
+    },
+    "DEADLINE": {
+      "precision": 0.92,
+      "recall": 1.0,
+      "f1-score": 0.9583333333333334,
+      "support": 23.0
+    }
+  }
+}

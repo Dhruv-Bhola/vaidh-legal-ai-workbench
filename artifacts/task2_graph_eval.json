@@ -1,0 +1,98 @@
+{
+  "graph_records": [
+    "statute-contract-extract",
+    "sc-796c056cd27c4167",
+    "sc-7e4e483983b04ca5",
+    "sc-012e230ed552c956",
+    "sc-02cb57b113ddae02",
+    "sc-03d72be4fab2889e",
+    "sc-04aa1bcb8d622040",
+    "sc-053834f2b5372087",
+    "sc-05ba6395aafad5d9",
+    "sc-063a67367afddce7",
+    "sc-06e98281786c17f0",
+    "sc-073574ab2cfb2aae"
+  ],
+  "num_nodes": 63,
+  "num_edges": 60,
+  "avg_graph_off": {
+    "recall@5": 1.0,
+    "mrr@5": 0.5833
+  },
+  "avg_graph_on": {
+    "recall@5": 1.0,
+    "mrr@5": 0.5833
+  },
+  "cases": [
+    {
+      "query_id": "Q09",
+      "graph_off": {
+        "recall@5": 1.0,
+        "mrr@5": 1.0,
+        "top5_docs": [
+          "statute-contract-extract",
+          "statute-limitation-extract",
+          "statute-arbitration-extract"
+        ]
+      },
+      "graph_on": {
+        "recall@5": 1.0,
+        "mrr@5": 1.0,
+        "top5_docs": [
+          "statute-contract-extract",
+          "statute-limitation-extract",
+          "statute-arbitration-extract"
+        ]
+      },
+      "paths_used": []
+    },
+    {
+      "query_id": "Q01",
+      "graph_off": {
+        "recall@5": 1.0,
+        "mrr@5": 0.5,
+        "top5_docs": [
+          "sc-26aa2adfaf277f30",
+          "sc-796c056cd27c4167",
+          "sc-2438a5933b0f5db1",
+          "sc-7e4e483983b04ca5"
+        ]
+      },
+      "graph_on": {
+        "recall@5": 1.0,
+        "mrr@5": 0.5,
+        "top5_docs": [
+          "sc-26aa2adfaf277f30",
+          "sc-796c056cd27c4167",
+          "sc-2438a5933b0f5db1",
+          "sc-7e4e483983b04ca5"
+        ]
+      },
+      "paths_used": []
+    },
+    {
+      "query_id": "Q02",
+      "graph_off": {
+        "recall@5": 1.0,
+        "mrr@5": 0.25,
+        "top5_docs": [
+          "sc-26aa2adfaf277f30",
+          "sc-2438a5933b0f5db1",
+          "sc-796c056cd27c4167",
+          "sc-7e4e483983b04ca5"
+        ]
+      },
+      "graph_on": {
+        "recall@5": 1.0,
+        "mrr@5": 0.25,
+        "top5_docs": [
+          "sc-26aa2adfaf277f30",
+          "sc-2438a5933b0f5db1",
+          "sc-796c056cd27c4167",
+          "sc-7e4e483983b04ca5"
+        ]
+      },
+      "paths_used": []
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "hardware": "Apple Silicon (macOS arm64)",
+  "corpus_passages": 5966,
+  "num_queries": 10,
+  "before_uncached_reload": {
+    "mean_ms": 2900.58,
+    "median_ms": 2806.91,
+    "index_reload_ms": 2772.73
+  },
+  "after_cached_in_memory": {
+    "mean_ms": 127.85,
+    "median_ms": 34.18,
+    "peak_ram_mib": 65.55
+  },
+  "speedup_pct": 95.59,
+  "simulated_failure": {
+    "status": "handled_gracefully",
+    "failed_step": "document_ingestion",
+    "error_type": "FileNotFoundError",
+    "message": "PDF not found or unreadable: corrupted_missing.pdf",
+    "user_facing_fallback": "Unable to read the selected PDF. Please verify the file is valid and retry; existing verified documents remain available."
+  }
+}

@@ -1,0 +1,379 @@
+{
+  "total_pairs": 60,
+  "train_pairs": 40,
+  "val_pairs": 20,
+  "val_families": [
+    "family-b25b63a33569035a",
+    "family-c571e9f6cbbf53eb"
+  ],
+  "val_mrr@5": {
+    "embed_only": 0.875,
+    "embed_plus_lexical": 0.875
+  },
+  "preferred_config": "embed_only",
+  "public_eval_averages": {
+    "hybrid": {
+      "avg_recall@5": 1.0,
+      "avg_mrr@5": 0.875
+    },
+    "embed_only": {
+      "avg_recall@5": 1.0,
+      "avg_mrr@5": 0.6667
+    },
+    "embed_plus_lexical": {
+      "avg_recall@5": 1.0,
+      "avg_mrr@5": 0.6083
+    }
+  },
+  "per_query": [
+    {
+      "query_id": "Q01",
+      "pool_size": 20,
+      "hybrid": {
+        "recall@5": 1.0,
+        "mrr@5": 0.5,
+        "top5_docs": [
+          "sc-26aa2adfaf277f30",
+          "sc-796c056cd27c4167",
+          "sc-2438a5933b0f5db1",
+          "sc-7e4e483983b04ca5"
+        ]
+      },
+      "embed_only": {
+        "recall@5": 1.0,
+        "mrr@5": 0.3333,
+        "top5_docs": [
+          "sc-7e4e483983b04ca5",
+          "sc-26aa2adfaf277f30",
+          "sc-796c056cd27c4167",
+          "sc-2438a5933b0f5db1"
+        ]
+      },
+      "embed_plus_lexical": {
+        "recall@5": 1.0,
+        "mrr@5": 1.0,
+        "top5_docs": [
+          "sc-796c056cd27c4167",
+          "sc-2438a5933b0f5db1",
+          "sc-7e4e483983b04ca5",
+          "sc-26aa2adfaf277f30"
+        ]
+      }
+    },
+    {
+      "query_id": "Q02",
+      "pool_size": 20,
+      "hybrid": {
+        "recall@5": 1.0,
+        "mrr@5": 0.25,
+        "top5_docs": [
+          "sc-26aa2adfaf277f30",
+          "sc-2438a5933b0f5db1",
+          "sc-796c056cd27c4167",
+          "sc-7e4e483983b04ca5"
+        ]
+      },
+      "embed_only": {
+        "recall@5": 1.0,
+        "mrr@5": 0.25,
+        "top5_docs": [
+          "sc-2438a5933b0f5db1",
+          "sc-26aa2adfaf277f30",
+          "sc-796c056cd27c4167",
+          "sc-7e4e483983b04ca5"
+        ]
+      },
+      "embed_plus_lexical": {
+        "recall@5": 1.0,
+        "mrr@5": 0.25,
+        "top5_docs": [
+          "sc-796c056cd27c4167",
+          "sc-2438a5933b0f5db1",
+          "sc-26aa2adfaf277f30",
+          "sc-7e4e483983b04ca5"
+        ]
+      }
+    },
+    {
+      "query_id": "Q03",
+      "pool_size": 20,
+      "hybrid": {
+        "recall@5": 1.0,
+        "mrr@5": 1.0,
+        "top5_docs": [
+          "sc-2438a5933b0f5db1",
+          "sc-26aa2adfaf277f30",
+          "sc-7e4e483983b04ca5",
+          "sc-796c056cd27c4167"
+        ]
+      },
+      "embed_only": {
+        "recall@5": 1.0,
+        "mrr@5": 1.0,
+        "top5_docs": [
+          "sc-2438a5933b0f5db1",
+          "sc-26aa2adfaf277f30",
+          "sc-796c056cd27c4167",
+          "sc-7e4e483983b04ca5"
+        ]
+      },
+      "embed_plus_lexical": {
+        "recall@5": 1.0,
+        "mrr@5": 1.0,
+        "top5_docs": [
+          "sc-2438a5933b0f5db1",
+          "sc-796c056cd27c4167",
+          "sc-26aa2adfaf277f30",
+          "sc-7e4e483983b04ca5"
+        ]
+      }
+    },
+    {
+      "query_id": "Q04",
+      "pool_size": 20,
+      "hybrid": {
+        "recall@5": 1.0,
+        "mrr@5": 1.0,
+        "top5_docs": [
+          "sc-efbf193a24e75f12",
+          "sc-ab2a746e4d3deaf9",
+          "sc-d49d61fc4803b680",
+          "sc-abaf0e20b5b849c1",
+          "sc-4c4284c9c3e39208"
+        ]
+      },
+      "embed_only": {
+        "recall@5": 1.0,
+        "mrr@5": 0.25,
+        "top5_docs": [
+          "sc-ab2a746e4d3deaf9",
+          "sc-4c4284c9c3e39208",
+          "sc-d49d61fc4803b680",
+          "sc-efbf193a24e75f12",
+          "sc-abaf0e20b5b849c1"
+        ]
+      },
+      "embed_plus_lexical": {
+        "recall@5": 1.0,
+        "mrr@5": 0.25,
+        "top5_docs": [
+          "sc-d49d61fc4803b680",
+          "sc-4c4284c9c3e39208",
+          "sc-ab2a746e4d3deaf9",
+          "sc-efbf193a24e75f12",
+          "sc-abaf0e20b5b849c1"
+        ]
+      }
+    },
+    {
+      "query_id": "Q05",
+      "pool_size": 20,
+      "hybrid": {
+        "recall@5": 1.0,
+        "mrr@5": 1.0,
+        "top5_docs": [
+          "sc-4c4284c9c3e39208",
+          "sc-d49d61fc4803b680",
+          "sc-71a194b827fe7b96",
+          "sc-f779aac6b4d00d4a",
+          "sc-2438a5933b0f5db1"
+        ]
+      },
+      "embed_only": {
+        "recall@5": 1.0,
+        "mrr@5": 0.3333,
+        "top5_docs": [
+          "sc-d49d61fc4803b680",
+          "sc-8dc1834aef48911f",
+          "sc-4c4284c9c3e39208",
+          "sc-2438a5933b0f5db1",
+          "sc-cda23a965265eca6"
+        ]
+      },
+      "embed_plus_lexical": {
+        "recall@5": 1.0,
+        "mrr@5": 0.25,
+        "top5_docs": [
+          "sc-f779aac6b4d00d4a",
+          "sc-d49d61fc4803b680",
+          "sc-8dc1834aef48911f",
+          "sc-4c4284c9c3e39208",
+          "sc-cda23a965265eca6"
+        ]
+      }
+    },
+    {
+      "query_id": "Q06",
+      "pool_size": 20,
+      "hybrid": {
+        "recall@5": 1.0,
+        "mrr@5": 1.0,
+        "top5_docs": [
+          "sc-abaf0e20b5b849c1",
+          "sc-2a0201a6338e4e2f",
+          "sc-ab2a746e4d3deaf9",
+          "sc-cda23a965265eca6",
+          "sc-d49d61fc4803b680"
+        ]
+      },
+      "embed_only": {
+        "recall@5": 1.0,
+        "mrr@5": 1.0,
+        "top5_docs": [
+          "sc-abaf0e20b5b849c1",
+          "sc-2a0201a6338e4e2f",
+          "sc-d49d61fc4803b680",
+          "sc-cda23a965265eca6",
+          "sc-ab2a746e4d3deaf9"
+        ]
+      },
+      "embed_plus_lexical": {
+        "recall@5": 1.0,
+        "mrr@5": 0.5,
+        "top5_docs": [
+          "sc-ab2a746e4d3deaf9",
+          "sc-abaf0e20b5b849c1",
+          "sc-cda23a965265eca6",
+          "sc-2a0201a6338e4e2f",
+          "sc-d49d61fc4803b680"
+        ]
+      }
+    },
+    {
+      "query_id": "Q07",
+      "pool_size": 20,
+      "hybrid": {
+        "recall@5": 1.0,
+        "mrr@5": 1.0,
+        "top5_docs": [
+          "sc-8fcec41b4f558d04",
+          "sc-03d72be4fab2889e",
+          "sc-af6eccb2791bee1c",
+          "sc-c99fe723734e332b",
+          "sc-eca0bff456758075"
+        ]
+      },
+      "embed_only": {
+        "recall@5": 1.0,
+        "mrr@5": 0.5,
+        "top5_docs": [
+          "sc-e81b93f8b137786f",
+          "sc-8fcec41b4f558d04",
+          "sc-03d72be4fab2889e",
+          "sc-eca0bff456758075",
+          "sc-c99fe723734e332b"
+        ]
+      },
+      "embed_plus_lexical": {
+        "recall@5": 1.0,
+        "mrr@5": 0.3333,
+        "top5_docs": [
+          "sc-eca0bff456758075",
+          "sc-af6eccb2791bee1c",
+          "sc-8fcec41b4f558d04",
+          "sc-e81b93f8b137786f",
+          "sc-03d72be4fab2889e"
+        ]
+      }
+    },
+    {
+      "query_id": "Q08",
+      "pool_size": 20,
+      "hybrid": {
+        "recall@5": 1.0,
+        "mrr@5": 1.0,
+        "top5_docs": [
+          "sc-cda23a965265eca6",
+          "sc-f779aac6b4d00d4a",
+          "sc-2438a5933b0f5db1",
+          "sc-d49d61fc4803b680"
+        ]
+      },
+      "embed_only": {
+        "recall@5": 1.0,
+        "mrr@5": 1.0,
+        "top5_docs": [
+          "sc-cda23a965265eca6",
+          "sc-d49d61fc4803b680",
+          "sc-2438a5933b0f5db1",
+          "sc-f779aac6b4d00d4a"
+        ]
+      },
+      "embed_plus_lexical": {
+        "recall@5": 1.0,
+        "mrr@5": 1.0,
+        "top5_docs": [
+          "sc-cda23a965265eca6",
+          "sc-d49d61fc4803b680",
+          "sc-2438a5933b0f5db1",
+          "sc-f779aac6b4d00d4a"
+        ]
+      }
+    },
+    {
+      "query_id": "Q09",
+      "pool_size": 20,
+      "hybrid": {
+        "recall@5": 1.0,
+        "mrr@5": 1.0,
+        "top5_docs": [
+          "statute-contract-extract",
+          "statute-limitation-extract",
+          "statute-arbitration-extract"
+        ]
+      },
+      "embed_only": {
+        "recall@5": 1.0,
+        "mrr@5": 1.0,
+        "top5_docs": [
+          "statute-contract-extract",
+          "statute-arbitration-extract",
+          "statute-limitation-extract"
+        ]
+      },
+      "embed_plus_lexical": {
+        "recall@5": 1.0,
+        "mrr@5": 0.5,
+        "top5_docs": [
+          "statute-arbitration-extract",
+          "statute-contract-extract",
+          "statute-limitation-extract"
+        ]
+      }
+    },
+    {
+      "query_id": "Q10",
+      "pool_size": 20,
+      "hybrid": {
+        "recall@5": 1.0,
+        "mrr@5": 1.0,
+        "top5_docs": [
+          "sc-efbf193a24e75f12",
+          "sc-ab2a746e4d3deaf9",
+          "sc-d49d61fc4803b680",
+          "sc-abaf0e20b5b849c1"
+        ]
+      },
+      "embed_only": {
+        "recall@5": 1.0,
+        "mrr@5": 1.0,
+        "top5_docs": [
+          "sc-efbf193a24e75f12",
+          "sc-ab2a746e4d3deaf9",
+          "sc-abaf0e20b5b849c1",
+          "sc-d49d61fc4803b680"
+        ]
+      },
+      "embed_plus_lexical": {
+        "recall@5": 1.0,
+        "mrr@5": 1.0,
+        "top5_docs": [
+          "sc-ab2a746e4d3deaf9",
+          "sc-d49d61fc4803b680",
+          "sc-efbf193a24e75f12",
+          "sc-abaf0e20b5b849c1"
+        ]
+      }
+    }
+  ]
+}
