@@ -1,5 +1,4 @@
-# Vaidh — Applied AI Legal Workbench
-**Exploration Lab, IIT Kanpur • Applied AI Developer Internship Assignment**  
+# Vaidh — Applied AI Legal Workbench  
 **Author:** Dhruv Bhola (`dharuvbhola@gmail.com`)
 
 Vaidh is a local, client-isolated legal AI workbench built on Python 3.12 and Streamlit. It handles PDF/OCR ingestion with SHA-256 duplicate detection and version tracking, Sparse/Dense/Hybrid search over the 244-document (1M-word) legal library, mini GraphRAG, a trained passage reranker with ablation, dynamic claim verification, a fine-tuned 12-role legal meeting classifier (`distilbert-base-uncased` on Apple Silicon MPS), and dependability/latency benchmarks.
